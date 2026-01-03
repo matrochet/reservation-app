@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site vitrine - Réservations</title>
+    <title>Application de Réservations</title>
     <style>
         :root {
             --bg: #0b1021;
